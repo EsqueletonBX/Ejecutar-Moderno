@@ -2,7 +2,7 @@
 
 # Ejecutar Moderno
 
-Alternativa gratis al Ejecutar de Windows, para Windows 10 y 11 de 64 bits. En español y sin publicidad.
+Alternativa gratis al Ejecutar de Windows, para Windows 10 y 11 de 64 bits. En español e inglés y sin publicidad.
 
 **[Descargar la última versión](https://github.com/EsqueletonBX/Ejecutar-Moderno/releases/latest/download/EjecutarModerno-Instalador.exe)** | [Versiones anteriores](../../releases) | [Página](https://esqueletonbxapp.netlify.app/ejecutar.html)
 
@@ -34,7 +34,7 @@ Mientras escribís aparecen tus comandos, tus programas y los comandos de Window
 
 Es liviano: abierto y sin usar, ocupa unos 8 MB de memoria.
 
-Está hecho en AutoHotkey 2.0.35 y compilado a .exe: no hace falta tener AutoHotkey.
+Está hecho en AutoHotkey 2.0.35 y compilado a .exe: no hace falta tener AutoHotkey instalado.
 
 ## Preguntas frecuentes
 
