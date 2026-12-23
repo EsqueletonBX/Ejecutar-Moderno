@@ -32,7 +32,7 @@ Mientras escribís aparecen tus comandos, tus programas y los comandos de Window
 1. Descargá `EjecutarModerno-Instalador.exe`.
 2. Abrilo y tocá **Instalar**. No pide permisos de administrador.
 
-Es liviano: abierto y sin usar, ocupa unos 8 MB de memoria.
+Es liviano: usa de 2 a 15 MB de memoria, según lo que estés haciendo.
 
 Está hecho en AutoHotkey 2.0.35 y compilado a .exe: no hace falta tener AutoHotkey instalado.
 
@@ -62,9 +62,9 @@ Cada vez que los abrís se fijan si hay una versión nueva y te avisan. La insta
 
 Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calculadora, para traer las cotizaciones.
 
-**¿Consumen mucha memoria?**
+**¿Cuánta memoria usan?**
 
-No. Abiertos y sin usar, la Calculadora Moderna y Ejecutar Moderno ocupan unos 8 MB de memoria cada uno, la Grabadora Moderna unos 15 MB y el Bloc Moderno unos 17 MB, con menos del 1 % del procesador. Medido en una PC con un Intel N95; con archivos grandes o grabando, usan algo más.
+Depende de lo que estés haciendo. Medido en una PC con un Intel N95: la Calculadora Moderna usa de 7 a 16 MB, el Bloc Moderno de 3 a 18 MB, la Grabadora Moderna de 1 a 18 MB y Ejecutar Moderno de 2 a 15 MB. Los números más bajos son con el programa quieto o minimizado. Los más altos son mientras usás Ajustes, que bajan solos unos segundos después de salir de ahí. Con archivos grandes o grabando, pueden usar algo más. En la misma PC, los programas que vienen instalados en Windows usaban bastante más: la Calculadora unos 37 MB, el Bloc de notas unos 78 MB y la Grabadora de sonidos unos 53 MB.
 
 **¿Qué necesito para usarlos?**
 
@@ -72,7 +72,7 @@ Windows 10 u 11 de 64 bits. Se instalan solo para tu usuario y no piden permisos
 
 **¿Combinan con rustyfiles?**
 
-Sí, tienen un estilo parecido y se elige en Ajustes, con los mismos nombres. Son proyectos distintos: rustyfiles lo hace otro autor.
+Sí, tienen un estilo parecido y se elige en Ajustes, con los mismos nombres: Mica, Mica Alt, Acrílico, Sólido y HyperGlass. El HyperGlass tiene los mismos ajustes que rustyfiles y puede usar el vidrio de Windows o uno propio que deja ver en vivo lo que hay detrás. Son proyectos distintos: rustyfiles lo hace otro autor.
 
 **¿Cómo los desinstalo?**
 
