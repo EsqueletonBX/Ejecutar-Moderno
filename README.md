@@ -84,4 +84,4 @@ Como cualquier otro: Configuración, Aplicaciones, Aplicaciones instaladas.
 - [Bloc Moderno](https://github.com/EsqueletonBX/Bloc-Moderno): alternativa al Bloc de notas de Windows
 - [Grabadora Moderna](https://github.com/EsqueletonBX/Grabadora-Moderna): alternativa a la Grabadora de sonidos de Windows
 
-Hecho por EsqueletonBX.
+Hecho por mi (EsqueletonBX).
