@@ -2020,8 +2020,8 @@ class App {
             for n in ["calc", "notepad", "grabadora"]
                 if (InStr(n, p) = 1 && (r := this.Mio(n)))
                     Mete({t: n, nom: n, det: RegExReplace(r, ".*\\|\.exe$") = "CalculadoraModerna" ? "Calculadora Moderna" : InStr(r, "Bloc") ? "Bloc Moderno" : "Grabadora Moderna", tipo: "mio"})
-        for h in this.hist
-            if (InStr(h, t) = 1)
+        for h in this.hist                                  ; los accesos directos se comparan por su nombre, no por la ruta (C:\...)
+            if (InStr(this.NomHist(h), t) = 1)
                 Mete(this.ItemHist(h))
         this.Rutas(t, Mete)
         for q in this.conocidos
@@ -2033,7 +2033,7 @@ class App {
                     Mete({t: o.ruta, nom: o.nom, det: "Programa", tipo: "prog"})
         if dos
             for h in this.hist
-                if InStr(h, t)
+                if InStr(this.NomHist(h), t)
                     Mete(this.ItemHist(h))
         while L.Length > 39
             L.Pop()
@@ -2148,6 +2148,7 @@ class App {
         }
         try Run('explorer.exe /select,"' r '"')
     }
+    static NomHist(h) => h ~= "i)\.lnk$" ? RegExReplace(h, "i)^.*\\|\.lnk$") : h
     static ItemHist(h) {
         if (h ~= "i)\.lnk$")
             return {t: h, nom: RegExReplace(h, "i)^.*\\|\.lnk$"), det: "Programa · reciente", tipo: "hist"}
